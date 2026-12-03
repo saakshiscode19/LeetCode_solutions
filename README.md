@@ -235,6 +235,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2751-robot-collisions](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/2751-robot-collisions) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
+| [3360-stone-removal-game](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3360-stone-removal-game) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 ## Binary Search
 |  |
@@ -421,6 +422,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2965-find-missing-and-repeated-values](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
+| [3360-stone-removal-game](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3360-stone-removal-game) |
 ## Database
 |  |
 | ------- |
