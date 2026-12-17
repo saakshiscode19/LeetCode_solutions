@@ -102,6 +102,7 @@
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -606,6 +607,7 @@
 | ------- |
 | [3546-equal-sum-grid-partition-i](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3548-equal-sum-grid-partition-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/saakshiscode19/LeetCode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Counting Sort
 |  |
 | ------- |
